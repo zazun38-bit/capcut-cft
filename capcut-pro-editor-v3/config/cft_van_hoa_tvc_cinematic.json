@@ -1,0 +1,509 @@
+{
+  "version": 3,
+  "title": "VĂN HÓA DOANH NGHIỆP CFT",
+  "genre": "cinematic",
+  "ratio": "16:9",
+  "fps": 30,
+  "cinema_bars": true,
+  "filter_enabled": false,
+  "media_dir": "..",
+  "source_volume": 0.0,
+  "fit": "cover",
+  "strict_overlays": false,
+  "voice": null,
+  "music": "footage/the_mountain-trailer-cinematic-593077.mp3",
+  "music_volume": 0.38,
+  "music_duck_volume": 0.11,
+  "clips": [
+    {
+      "file": "footage/DJI_20261216_093008_402_video.mp4",
+      "source_in": 2.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "footage/00_Broll_Chung/AHAO2662.MP4",
+      "source_in": 99.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "footage/DCBI3551.MP4",
+      "source_in": 13.5,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "闪黑",
+      "transition_duration": 0.65
+    },
+    {
+      "file": "footage/NDFI4765.MP4",
+      "source_in": 1.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/SKXS6853.mp4",
+      "source_in": 15.5,
+      "duration": 14.5,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": null
+    },
+    {
+      "file": "footage/NBHW8659.MP4",
+      "source_in": 3.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/JWRK0543.mp4",
+      "source_in": 345.7,
+      "duration": 16.8,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": null
+    },
+    {
+      "file": "footage/00_Broll_Chung/AHAO2662.MP4",
+      "source_in": 30.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/CSNR9059.mp4",
+      "source_in": 37.3,
+      "duration": 9.2,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": null
+    },
+    {
+      "file": "footage/00_Broll_Chung/AHAO2662.MP4",
+      "source_in": 64.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/DJI_20261216_120415_503_video.mp4",
+      "source_in": 41.6,
+      "duration": 18.6,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": null
+    },
+    {
+      "file": "footage/DCBI3551.MP4",
+      "source_in": 2.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/RLXZ0067.mp4",
+      "source_in": 55.4,
+      "duration": 15.4,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": null
+    },
+    {
+      "file": "editor_assets/voice_cleaned/OHWX4156.mp4",
+      "source_in": 38.8,
+      "duration": 12.5,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": null
+    },
+    {
+      "file": "footage/BESR7788.MP4",
+      "source_in": 3.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/DHXL0069.mp4",
+      "source_in": 98.0,
+      "duration": 10.5,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": "闪黑",
+      "transition_duration": 0.65
+    },
+    {
+      "file": "footage/DJI_20261216_093008_402_video.mp4",
+      "source_in": 8.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "editor_assets/voice_cleaned/DJI_20261216_115117_593_video.mp4",
+      "source_in": 26.1,
+      "duration": 17.2,
+      "volume": 1.0,
+      "lut": "luts/clean_contrast_rec709.cube",
+      "dehaze": false,
+      "transition": "闪黑",
+      "transition_duration": 0.65
+    },
+    {
+      "file": "footage/DCBI3551.MP4",
+      "source_in": 14.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "footage/00_Broll_Chung/AHAO2662.MP4",
+      "source_in": 4.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": "叠化",
+      "transition_duration": 0.5
+    },
+    {
+      "file": "footage/DJI_20261216_093008_402_video.mp4",
+      "source_in": 14.5,
+      "duration": 3.0,
+      "volume": 0.0,
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "transition": null
+    }
+  ],
+  "texts": [
+    {
+      "start": 0.5,
+      "duration": 8.0,
+      "title": "VĂN HÓA DOANH NGHIỆP CFT",
+      "subtitle": "ĐỒNG LÒNG KIẾN TẠO GIÁ TRỊ BỀN VỮNG",
+      "position": "center",
+      "title_y": -0.20,
+      "subtitle_y": -0.44,
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 9.1,
+      "duration": 2.8,
+      "title": "BỘ PHẬN SẢN XUẤT",
+      "subtitle": "Trách nhiệm từ từng công việc mỗi ngày",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 12.4,
+      "duration": 9.0,
+      "title": "BỘ PHẬN SẢN XUẤT",
+      "subtitle": "Chuyển mình tích cực — Nâng cao trách nhiệm",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 26.6,
+      "duration": 2.8,
+      "title": "BỘ PHẬN KỸ THUẬT",
+      "subtitle": "Lãnh đạo làm gương — Chủ động lắng nghe",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 29.9,
+      "duration": 10.0,
+      "title": "BỘ PHẬN KỸ THUẬT",
+      "subtitle": "Chia sẻ & phối hợp nhịp nhàng các bộ phận",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 46.4,
+      "duration": 2.8,
+      "title": "BỘ PHẬN QC",
+      "subtitle": "Chuẩn mực chất lượng trên từng công đoạn",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 49.7,
+      "duration": 8.2,
+      "title": "BỘ PHẬN QC",
+      "subtitle": "Phối hợp, trách nhiệm & chất lượng lên đầu",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 58.6,
+      "duration": 2.8,
+      "title": "BỘ PHẬN KHO VẬN",
+      "subtitle": "Chủ động sẻ chia — Triển khai nhanh gọn",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 61.9,
+      "duration": 11.0,
+      "title": "BỘ PHẬN KHO VẬN",
+      "subtitle": "Phối hợp giao nhận hiệu quả & tích cực",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 80.2,
+      "duration": 2.8,
+      "title": "KHỐI VĂN PHÒNG",
+      "subtitle": "Kế toán & Hành chính Nhân sự đồng lòng",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 83.5,
+      "duration": 10.0,
+      "title": "VĂN PHÒNG — KẾ TOÁN",
+      "subtitle": "Văn hóa doanh nghiệp tạo điểm chung kết nối",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 98.9,
+      "duration": 10.0,
+      "title": "VĂN PHÒNG — HCNS",
+      "subtitle": "Đồng lòng từ lãnh đạo tới từng đồng nghiệp",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 111.1,
+      "duration": 2.8,
+      "title": "TINH THẦN ĐOÀN KẾT CFT",
+      "subtitle": "Gắn kết mọi thành viên vì mục tiêu chung",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 114.4,
+      "duration": 9.0,
+      "title": "VĂN PHÒNG & VẬN HÀNH CFT",
+      "subtitle": "Đoàn kết — Nền tảng quan trọng nhất của CFT",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 124.6,
+      "duration": 2.8,
+      "title": "BAN LÃNH ĐẠO CFT",
+      "subtitle": "Đồng hành dẫn lối — Kiến tạo tương lai",
+      "position": "center",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    },
+    {
+      "start": 127.9,
+      "duration": 12.0,
+      "title": "BAN LÃNH ĐẠO CFT",
+      "subtitle": "Thay đổi nhận thức — Đồng lòng xây dựng 2027",
+      "position": "lower",
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 8,
+      "animation": "渐显"
+    },
+    {
+      "start": 145.2,
+      "duration": 8.2,
+      "title": "CFT VINA COPPER",
+      "subtitle": "CHUẨN MỰC CHẤT LƯỢNG — VỮNG BƯỚC TƯƠNG LAI",
+      "position": "center",
+      "title_y": -0.22,
+      "subtitle_y": -0.46,
+      "color": "#F5AB4D",
+      "subtitle_color": "#F7FAFF",
+      "line_spacing": 10,
+      "animation": "向上滑动"
+    }
+  ],
+  "overlays": [
+    {
+      "file": "footage/LOGO FULL COLOR.png",
+      "start": 0.5,
+      "duration": 8.0,
+      "x": 0.0,
+      "y": 0.26,
+      "scale": 0.36,
+      "mode": "native",
+      "frame": "logo"
+    },
+    {
+      "role": "cutaway",
+      "file": "footage/00_Broll_Chung/AHAO2662.MP4",
+      "source_in": 18.0,
+      "start": 18.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "fit": "cover",
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "mode": "native"
+    },
+    {
+      "role": "cutaway",
+      "file": "footage/NDFI4765.MP4",
+      "source_in": 8.0,
+      "start": 36.5,
+      "duration": 3.0,
+      "volume": 0.0,
+      "fit": "cover",
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "mode": "native"
+    },
+    {
+      "role": "cutaway",
+      "file": "footage/NBHW8659.MP4",
+      "source_in": 12.0,
+      "start": 69.0,
+      "duration": 3.2,
+      "volume": 0.0,
+      "fit": "cover",
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "mode": "native"
+    },
+    {
+      "role": "cutaway",
+      "file": "footage/DCBI3551.MP4",
+      "source_in": 7.0,
+      "start": 89.5,
+      "duration": 3.0,
+      "volume": 0.0,
+      "fit": "cover",
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "mode": "native"
+    },
+    {
+      "role": "cutaway",
+      "file": "footage/QGHB8452.MP4",
+      "source_in": 12.0,
+      "start": 103.5,
+      "duration": 2.8,
+      "volume": 0.0,
+      "fit": "cover",
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "mode": "native"
+    },
+    {
+      "role": "cutaway",
+      "file": "footage/DCBI3551.MP4",
+      "source_in": 10.5,
+      "start": 135.0,
+      "duration": 3.0,
+      "volume": 0.0,
+      "fit": "cover",
+      "lut": "luts/copper_warm_rec709.cube",
+      "dehaze": true,
+      "mode": "native"
+    },
+    {
+      "file": "footage/LOGO FULL COLOR.png",
+      "start": 145.2,
+      "duration": 8.2,
+      "x": 0.0,
+      "y": 0.22,
+      "scale": 0.38,
+      "mode": "native",
+      "frame": "logo"
+    }
+  ]
+}

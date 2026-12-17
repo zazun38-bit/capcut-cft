@@ -1,0 +1,9 @@
+.cft-editor-venv/
+venv/
+node_modules/
+__pycache__/
+editor_assets/
+footage/*
+!footage/.gitkeep
+.env
+*.log

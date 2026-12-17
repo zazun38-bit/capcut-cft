@@ -1,0 +1,169 @@
+{
+  "version": 3,
+  "title": "CFT VINA COPPER",
+  "genre": "corporate",
+  "ratio": "16:9",
+  "fps": 30,
+  "media_dir": "../footage",
+  "source_volume": 0.0,
+  "clips": [
+    {
+      "file": "NZQU0709.MP4",
+      "source_in": 0.0,
+      "duration": 2.5,
+      "transition": "叠化"
+    },
+    {
+      "file": "UEHI8464.MP4",
+      "source_in": 13.0,
+      "duration": 2.5,
+      "transition": "叠化"
+    },
+    {
+      "file": "NZQU0709.MP4",
+      "source_in": 4.0,
+      "duration": 7.5,
+      "transition": "叠化"
+    },
+    {
+      "file": "XOYM8414.MP4",
+      "source_in": 0.0,
+      "duration": 9.0,
+      "transition": "叠化"
+    },
+    {
+      "file": "MZUN2218.MP4",
+      "source_in": 2.0,
+      "duration": 7.5,
+      "transition": "叠化"
+    },
+    {
+      "file": "CQPW1199.MP4",
+      "source_in": 6.0,
+      "duration": 7.5,
+      "transition": "叠化"
+    },
+    {
+      "file": "CQPW1199.MP4",
+      "source_in": 48.0,
+      "duration": 8.0,
+      "transition": "叠化"
+    },
+    {
+      "file": "UEHI8464.MP4",
+      "source_in": 16.0,
+      "duration": 8.0,
+      "transition": "叠化"
+    },
+    {
+      "file": "UEHI8464.MP4",
+      "source_in": 94.0,
+      "duration": 7.5,
+      "transition": "叠化"
+    }
+  ],
+  "texts": [
+    {
+      "start": 0.4,
+      "duration": 4.3,
+      "title": "CFT VINA COPPER",
+      "subtitle": "Năng lượng bền bỉ - Chuẩn mực quốc tế",
+      "position": "center"
+    },
+    {
+      "start": 5.3,
+      "duration": 6.9,
+      "title": "TÂM HUYẾT CON NGƯỜI CFT",
+      "subtitle": "Nhịp đập bền bỉ phía sau ánh đồng đỏ",
+      "position": "lower"
+    },
+    {
+      "start": 12.8,
+      "duration": 8.4,
+      "title": "CHUẨN MỰC QUỐC TẾ EPD",
+      "subtitle": "Bảo chứng Dây đồng ETP & Dây đồng trần",
+      "position": "lower"
+    },
+    {
+      "start": 21.8,
+      "duration": 6.9,
+      "title": "TINH THẦN ĐỒNG TIẾN",
+      "subtitle": "Đồng lòng chung nhịp - Vững bước vươn xa",
+      "position": "lower"
+    },
+    {
+      "start": 29.3,
+      "duration": 6.9,
+      "title": "VẬN HÀNH CHUYÊN NGHIỆP",
+      "subtitle": "Chuẩn xác & An toàn trong từng điều phối",
+      "position": "lower"
+    },
+    {
+      "start": 36.8,
+      "duration": 7.4,
+      "title": "ĐỒNG HÀNH HẠ TẦNG HIỆN ĐẠI",
+      "subtitle": "Nguồn năng lượng tinh khiết & bền vững",
+      "position": "lower"
+    },
+    {
+      "start": 44.8,
+      "duration": 7.4,
+      "title": "CHỨNG NHẬN BỀN VỮNG ESG",
+      "subtitle": "Hộ chiếu xanh vươn tầm công nghiệp Việt",
+      "position": "lower"
+    },
+    {
+      "start": 53.0,
+      "duration": 6.7,
+      "title": "CÔNG TY DÂY ĐỒNG VIỆT NAM CFT",
+      "subtitle": "Kiến tạo chất lượng - Vững bước tương lai xanh\ncft-vietnam.com",
+      "position": "center"
+    }
+  ],
+  "overlays": [
+    {
+      "file": "2. RoHS_ROD_2026_VNHL2601002562EE.pdf.png",
+      "start": 12.8,
+      "duration": 4.1,
+      "x": 0.53,
+      "y": 0.14,
+      "scale": 0.53,
+      "mode": "native",
+      "frame": "cert"
+    },
+    {
+      "file": "2. RoHS_ROD_2026_VNHL2601002562EE.pdf (1).png",
+      "start": 17.1,
+      "duration": 4.1,
+      "x": 0.53,
+      "y": 0.14,
+      "scale": 0.53,
+      "mode": "native",
+      "frame": "cert"
+    },
+    {
+      "file": "Untitled design (2).png",
+      "start": 44.9,
+      "duration": 7.3,
+      "x": 0.52,
+      "y": 0.14,
+      "scale": 0.55,
+      "mode": "native",
+      "frame": "cert"
+    },
+    {
+      "file": "LOGO FULL COLOR.png",
+      "start": 52.8,
+      "duration": 7.0,
+      "x": 0.0,
+      "y": 0.3,
+      "scale": 0.33,
+      "mode": "native",
+      "frame": "logo"
+    }
+  ],
+  "voice": null,
+  "music": null,
+  "voice_start": 5.0,
+  "note": "Chuyển từ timing v2 của người dùng. Chưa có media để xác minh tên chứng nhận/cảnh/voice; cần kiểm tra footage trước khi chạy."
+}

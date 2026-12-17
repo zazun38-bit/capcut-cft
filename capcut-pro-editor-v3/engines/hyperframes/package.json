@@ -1,0 +1,10 @@
+{
+  "name": "cft-hyperframes-overlay",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "dependencies": {
+    "hyperframes": "0.10.43",
+    "gsap": "3.15.0"
+  }
+}

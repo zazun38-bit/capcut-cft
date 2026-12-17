@@ -1,0 +1,22 @@
+{
+  "name": "cft-remotion-overlay",
+  "private": true,
+  "version": "3.0.0",
+  "type": "module",
+  "scripts": {
+    "render": "node render.mjs",
+    "check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "remotion": "4.0.549",
+    "react": "19.0.0",
+    "react-dom": "19.0.0"
+  },
+  "devDependencies": {
+    "typescript": "5.8.3",
+    "@types/react": "19.0.10",
+    "@types/react-dom": "19.0.4"
+  }
+}
